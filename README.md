@@ -1,10 +1,21 @@
 # 왁제이맥스 모드 자동 업데이트
 
-[실행기 받기](https://raw.githubusercontent.com/hyeonhoi034/wjmax-new-songs/mod-updates-v1/WJMAX-ModStart.zip) · [배포 목록](https://raw.githubusercontent.com/hyeonhoi034/wjmax-new-songs/mod-updates-v1/channel.json)
+[Windows 설치 프로그램 받기](https://raw.githubusercontent.com/hyeonhoi034/wjmax-new-songs/mod-updates-v1/WJMAX-ModStart-Setup.exe) · [수동 설치용 ZIP](https://raw.githubusercontent.com/hyeonhoi034/wjmax-new-songs/mod-updates-v1/WJMAX-ModStart.zip) · [배포 목록](https://raw.githubusercontent.com/hyeonhoi034/wjmax-new-songs/mod-updates-v1/channel.json)
 
 Windows 64비트에서 기존 왁제이맥스와 BepInEx 5 설치본을 사용합니다. 단위인정, 멀티 PvP, 커스텀 곡·7KEY, 빠른 실행 중 이미 설치된 모드만 업데이트합니다. osu! 스킨 모드, 게임 본체, 곡, 단위 맵, 설정과 기록은 배포 대상에서 제외합니다.
 
-## 설치와 실행
+## 실행기 설치
+
+1. `WJMAX-ModStart-Setup.exe`를 다운로드하고 게임을 종료합니다. ZIP은 수동 설치에만 필요합니다.
+2. 설치 프로그램에서 게임 폴더를 확인합니다. 위치가 비어 있으면 **찾아보기**에서 `WJMAX.exe`를 선택합니다.
+3. **설치 / 복구**를 누릅니다. 설치가 끝나면 바탕화면의 **왁제이맥스 (자동 업데이트)** 를 엽니다.
+
+이미 같은 실행기가 설치되어 있으면 빠진 파일만 추가합니다. 다른 설정이나 파일이 있으면 덮어쓰지 않고 중지합니다. 실행기 설치에는 인터넷 연결이 필요하지 않습니다. 자동 업데이트 확인 시에는 인터넷을 사용합니다.
+
+설치 프로그램 SHA-256  
+`E85C55E09DE6A985B7F3779FEECD06D8C0CF236AE209663CB079ABDC2C2A8073`
+
+## ZIP으로 수동 설치
 
 1. 게임을 종료하고 압축을 별도 폴더에 풉니다. 게임 폴더는 `WJMAX.exe`가 있는 곳입니다.
 2. `WJMAX-ModStart` 폴더를 게임 폴더에 복사합니다. 직접 실행 시에도 업데이트하려면 `BepInEx/patchers/WJMAXModStart.dll` 한 개를 게임의 같은 위치에 추가합니다. 기존 파일이 있다면 먼저 버전을 확인하세요.
